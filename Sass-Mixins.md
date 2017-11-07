@@ -1,6 +1,8 @@
 # Sass Mixins
 * [Border Radius](#border-radius)
 
+***
+
 ## Border Radius
 ### Mixin
 ```scss
