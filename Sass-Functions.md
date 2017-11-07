@@ -4,6 +4,9 @@
 ***
 
 ## Border Radius
+### Dependencies
+* [Border Radius Settings](sass-settings#border-radius)
+
 ### Mixin
 ```scss
 /* -------------------------------------------------- */
