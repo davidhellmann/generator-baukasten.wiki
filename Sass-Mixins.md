@@ -1,4 +1,4 @@
-# Sass Mixins
+# Table of contents
 * [Border Radius](#border-radius)
 
 ***
