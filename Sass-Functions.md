@@ -7,18 +7,20 @@
 ### Dependencies
 * [Border Radius Settings](sass-settings#border-radius)
 
-### Mixin
+### Function
 ```scss
-/* -------------------------------------------------- */
-/*    Border Radius
-/* -------------------------------------------------- */
+/*
+ |--------------------------------------------------------------------------
+ |  Border Radius
+ |--------------------------------------------------------------------------
+ */
 
 @function borderradius($key) {
-  @if map-has-key($dh-borderradius, $key) {
-    @return map-get($dh-borderradius, $key);
+  @if map-has-key($bk-borderradius, $key) {
+    @return map-get($bk-borderradius, $key);
   }
 
-  @warn "Unknown '#{$key}' in #{map-keys($dh-borderradius)}";
+  @warn "Unknown '#{$key}' in #{map-keys($bk-borderradius)}";
   @return null;
 }
 
@@ -43,3 +45,50 @@
 ```
 
 ***
+
+## __NAME__
+### Dependencies
+* [SAMPLE__TEXT](__LINK__)
+
+### Function
+```scss
+  __MISSING__
+```
+### Usage
+```scss
+.card {
+  @include br('2');
+}
+```
+
+### Output
+```css
+.card {
+  border-radius: 5px;
+}
+```
+
+***
+
+## __NAME__
+### Dependencies
+* [SAMPLE__TEXT](__LINK__)
+
+### Function
+```scss
+  __MISSING__
+```
+
+### Usage
+```scss
+.card {
+  @include br('2');
+}
+```
+
+### Output
+```css
+.card {
+  border-radius: 5px;
+}
+```
