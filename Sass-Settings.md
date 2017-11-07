@@ -1,4 +1,4 @@
-# Settings
+# Table of contents
 * [Border Radius](#border-radius)
 
 ***
