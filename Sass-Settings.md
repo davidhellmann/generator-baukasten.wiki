@@ -2,6 +2,11 @@
 * [Border Radius](#border-radius)
 * [Box Shadows](#box-shadows)
 * [Breakpoints](#breakpoints)
+* [Colors](#colors)
+* [Easings](#easings)
+* [Font Families](#font-families)
+* [Fonts](#fonts)
+* [Grid](#grid)
 
 ***
 
