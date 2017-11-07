@@ -1,5 +1,10 @@
 # Table of contents
 * [Border Radius](#border-radius)
+* [Box Shadow](#box-shadow)
+* [Calc EM](#calc-em)
+* [Calc REM](#calc-rem)
+* [Color](#color)
+* [Ease](#ease)
 
 ***
 
