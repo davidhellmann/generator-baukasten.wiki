@@ -93,12 +93,12 @@ $breakpoint-l:      1280px;
 $breakpoint-xl:     1680px;
 
 $dh-breakpoints: (
-        '0':      $breakpoint-0,
-        'xs':     $breakpoint-xs,
-        's':      $breakpoint-s,
-        'm':      $breakpoint-m,
-        'l':      $breakpoint-l,
-        'xl':     $breakpoint-xl,
+  '0':      $breakpoint-0,
+  'xs':     $breakpoint-xs,
+  's':      $breakpoint-s,
+  'm':      $breakpoint-m,
+  'l':      $breakpoint-l,
+  'xl':     $breakpoint-xl,
 );
 
 $breakpoints: im-to-em($dh-breakpoints);
