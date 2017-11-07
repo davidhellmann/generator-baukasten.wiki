@@ -5,6 +5,9 @@
 * [Calc REM](#calc-rem)
 * [Color](#color)
 * [Ease](#ease)
+* [Font Family](#font-family)
+* [Power](#power)
+* [Space](#space)
 
 ***
 
@@ -277,25 +280,164 @@ $bk-browserContext: 16;
 
 ***
 
-## __NAME__
+## Font Family
 ### Dependencies
-* [SAMPLE__TEXT](__LINK__)
+* [Font Families Settings](sass-settings#font-families)
 
 ### Function
 ```scss
-  __MISSING__
+/*
+ |--------------------------------------------------------------------------
+ |  Font Families
+ |--------------------------------------------------------------------------
+ */
+
+@function fontfamily($key) {
+  @if map-has-key($bk-fontfamilies, $key) {
+    @return map-get($bk-fontfamilies, $key);
+  }
+
+  @warn "Unknown '#{$key}' in #{map-keys($bk-fontfamilies)}";
+  @return null;
+}
+
+// Shorthand Version
+@function ff($key) {
+  @return fontfamily($key);
+}
 ```
 
 ### Usage
 ```scss
 .example {
-  foo: br('2');
+  font-family: ff('serif');
 }
 ```
 
 ### Output
 ```css
 .example {
-  border-radius: 5px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+```
+
+***
+
+## Power
+
+### Function
+```scss
+/*
+ |--------------------------------------------------------------------------
+ |  POW
+ |--------------------------------------------------------------------------
+ */
+
+@function pow($number, $exponent) {
+  @if (round($exponent) != $exponent) {
+    @return exp($exponent * ln($number));
+  }
+
+  $value: 1;
+
+  @if $exponent > 0 {
+    @for $i from 1 through $exponent {
+      $value: $value * $number;
+    }
+  } @else if $exponent < 0 {
+    @for $i from 1 through -$exponent {
+      $value: $value / $number;
+    }
+  }
+
+  @return $value;
+}
+
+@function factorial($value) {
+  $result: 1;
+
+  @if $value == 0 {
+    @return $result;
+  }
+
+  @for $index from 1 through $value {
+    $result: $result * $index;
+  }
+
+  @return $result;
+}
+
+@function summation($iteratee, $input, $initial: 0, $limit: 100) {
+  $sum: 0;
+
+  @for $index from $initial to $limit {
+    $sum: $sum + call($iteratee, $input, $index);
+  }
+
+  @return $sum;
+}
+
+@function exp-maclaurin($x, $n) {
+  @return (pow($x, $n) / factorial($n));
+}
+
+@function exp($value) {
+  @return summation('exp-maclaurin', $value, 0, 100);
+}
+
+@function ln-maclaurin($x, $n) {
+  @return (pow(-1, $n + 1) / $n) * (pow($x - 1, $n));
+}
+
+@function ln($value) {
+  $ten-exp: 1;
+  $ln-ten: 2.30258509;
+
+  @while ($value > pow(10, $ten-exp)) {
+    $ten-exp: $ten-exp + 1;
+  }
+
+  @return summation(ln-maclaurin, $value / pow(10, $ten-exp), 1, 100) + $ten-exp * $ln-ten;
+}
+```
+
+***
+
+## Space
+### Dependencies
+* [Grid Settings](sass-settings#grid)
+* [Calc REM Function](sass-functions#calc-rem)
+
+### Function
+```scss
+/*
+ |--------------------------------------------------------------------------
+ |  Space
+ |--------------------------------------------------------------------------
+ */
+// Dependencies
+@import 'tools.function.calc-rem';
+
+@function space($key) {
+  @return (calc-rem($bk-gutterWidth) * $key);
+}
+
+// Shorthand Version
+@function s($key) {
+  @return space($key);
+}
+```
+
+### Usage
+```scss
+.example {
+  padding: s('2');
+}
+```
+
+### Output
+```css
+.example {
+  padding: 16px;
 }
 ```
