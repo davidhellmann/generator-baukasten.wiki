@@ -1,5 +1,7 @@
 # Table of contents
 * [Border Radius](#border-radius)
+* [Box Shadows](#box-shadows)
+* [Breakpoints](#breakpoints)
 
 ***
 
