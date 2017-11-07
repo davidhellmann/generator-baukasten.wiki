@@ -55,3 +55,47 @@ $dh-boxshadows: (
   '5':      $box-shadow-level-5,
 );
 ```
+
+***
+
+## Breakpoints
+
+```scss
+/* -------------------------------------------------- */
+/*    Breakpoints
+/* -------------------------------------------------- */
+
+// Vendors
+// Include Media Breakpoint Mixin
+// URL: http://include-media.com/
+@import '~include-media/dist/include-media';
+
+@function im-to-em($breakpoints, $base-value: 16px) {
+  $new-breakpoints: ();
+
+  @each $name, $value in $breakpoints {
+    $em-value: ($value / $base-value) * 1em;
+    $new-breakpoints: map-merge($new-breakpoints, ($name: $em-value));
+  }
+
+  @return $new-breakpoints;
+}
+
+$breakpoint-0:      0px;
+$breakpoint-xs:     480px;
+$breakpoint-s:      667px;
+$breakpoint-m:      1024px;
+$breakpoint-l:      1280px;
+$breakpoint-xl:     1680px;
+
+$dh-breakpoints: (
+        '0':      $breakpoint-0,
+        'xs':     $breakpoint-xs,
+        's':      $breakpoint-s,
+        'm':      $breakpoint-m,
+        'l':      $breakpoint-l,
+        'xl':     $breakpoint-xl,
+);
+
+$breakpoints: im-to-em($dh-breakpoints);
+```
