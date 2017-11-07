@@ -374,10 +374,10 @@ $bk-maxWidth: $bk-columnWidth * $bk-columns;
 
 ***
 
-## Headline
+## __NAME__
 ### Dependencies
-* [Border Radius Function](sass-functions#border-radius)
+* [SAMPLE__TEXT](__LINK__)
 
 ```scss
-
+  __MISSING__
 ```
