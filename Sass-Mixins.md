@@ -1,5 +1,5 @@
 # Sass Mixins
-* [[Border Radius|border-radius]]
+* [[Border Radius|#border-radius]]
 
 ## Border Radius
 ### Mixin
