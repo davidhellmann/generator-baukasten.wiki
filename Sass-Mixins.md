@@ -1,6 +1,7 @@
 # Sass Mixins
 
 ## Border Radius
+### Mixin
 ```scss
 /* -------------------------------------------------- */
 /*    Border Radius
@@ -18,5 +19,19 @@
 // Shorthand Version
 @function br($key) {
   @return borderradius($key);
+}
+```
+
+### Usage
+```scss
+.card {
+  @include br('2');
+}
+```
+
+### Output
+```css
+.card {
+  border-radius: 5px;
 }
 ```
