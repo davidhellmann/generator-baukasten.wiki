@@ -5,7 +5,7 @@
 
 ## Border Radius
 ### Dependencies
-* [Border Radius Mixin](sass-mixins#border-radius)
+* [Border Radius Function](sass-functions#border-radius)
 
 ```scss
 /* -------------------------------------------------- */
