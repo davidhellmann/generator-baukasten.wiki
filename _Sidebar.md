@@ -1,2 +1,5 @@
-# Content Directory
+### Content Directory
 * [Home](home)
+
+#### Sass
+* [Mixins](sass-mixins)
