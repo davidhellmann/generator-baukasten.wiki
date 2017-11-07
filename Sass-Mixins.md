@@ -1,1 +1,22 @@
-.
+# Sass Mixins
+
+## Border Radius
+```scss
+/* -------------------------------------------------- */
+/*    Border Radius
+/* -------------------------------------------------- */
+
+@function borderradius($key) {
+  @if map-has-key($dh-borderradius, $key) {
+    @return map-get($dh-borderradius, $key);
+  }
+
+  @warn "Unknown '#{$key}' in #{map-keys($dh-borderradius)}";
+  @return null;
+}
+
+// Shorthand Version
+@function br($key) {
+  @return borderradius($key);
+}
+```
