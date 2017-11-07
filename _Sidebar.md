@@ -1,1 +1,2 @@
-[Home](home)
+# Content Directory
+* [Home](home)
