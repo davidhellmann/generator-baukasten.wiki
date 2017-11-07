@@ -2,6 +2,6 @@
 * [Home](home)
 
 #### Sass
+* [Functions](sass-functions)
 * [Settings](sass-settings)
 * [Mixins](sass-mixins)
-* [Functions](sass-functions)

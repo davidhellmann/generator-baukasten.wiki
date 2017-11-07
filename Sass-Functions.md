@@ -171,6 +171,107 @@ $bk-browserContext: 16;
 
 ***
 
+## Color
+### Dependencies
+* [Color Settings](sass-settings#colors)
+
+### Function
+```scss
+/*
+ |--------------------------------------------------------------------------
+ |  Colors
+ |--------------------------------------------------------------------------
+ */
+
+@function color($key, $tone: base) {
+  @if map-has-key($bk-colors, $key) {
+    $getTone: map-get(map-get($bk-colors, $key), $tone);
+
+    @if ($getTone != null) {
+      @return map-get(map-get($bk-colors, $key), $tone);
+    } @else {
+      @warn "'#{$tone}' is not a valid tone in: '#{$key}'";
+      @return null;
+    }
+  }
+
+  @warn "'#{$key}' is not a valid color in: '$bk-colors'";
+  @return null;
+}
+
+// Shorthand Version
+@function c($key, $tone: base) {
+  @return color($key, $tone);
+}
+```
+
+### Usage
+```scss
+.example {
+  color: c('red');
+
+  &:hover {
+    color: c('red', 'dark');
+  }
+}
+```
+
+### Output
+```css
+.example {
+  color: #F44336;
+}
+
+.example:hover {
+  color: #DB3C30
+}
+```
+
+***
+
+## Ease
+### Dependencies
+* [Ease Settings](sass-settings#Easings)
+
+### Function
+```scss
+/*
+ |--------------------------------------------------------------------------
+ |  Easings
+ |--------------------------------------------------------------------------
+ */
+
+@function ease($key) {
+  @if map-has-key($bk-easings, $key) {
+    @return map-get($bk-easings, $key);
+  }
+
+  @warn "Unknown '#{$key}' in #{map-keys($bk-easings)}";
+  @return null;
+}
+
+// Shorthand Version
+@function e($key) {
+  @return ease($key);
+}
+```
+
+### Usage
+```scss
+.example {
+  transiton: all 1s ease('out-cubic');
+}
+```
+
+### Output
+```css
+.example {
+  transiton: all 1s cubic-bezier(0.215, 0.610, 0.355, 1.000);
+}
+```
+
+***
+
 ## __NAME__
 ### Dependencies
 * [SAMPLE__TEXT](__LINK__)
