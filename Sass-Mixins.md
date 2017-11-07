@@ -1,4 +1,5 @@
 # Sass Mixins
+* [[Border Radius|border-radius]]
 
 ## Border Radius
 ### Mixin
@@ -35,3 +36,5 @@
   border-radius: 5px;
 }
 ```
+
+***
