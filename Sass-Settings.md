@@ -61,6 +61,8 @@ $dh-boxshadows: (
 ***
 
 ## Breakpoints
+### Dependencies
+* [Include Media](http://include-media.com/)
 
 ```scss
 /* -------------------------------------------------- */
