@@ -13,7 +13,7 @@
 
 ## Border Radius
 ### Dependencies
-* [Border Radius Settings](sass-settings#border-radius)
+* [Border Radius Settings](scss-settings#border-radius)
 
 ### Function
 ```scss
@@ -56,7 +56,7 @@
 
 ## Box Shadow
 ### Dependencies
-* [Box Shadow Settings](sass-settings#box-shadow)
+* [Box Shadow Settings](scss-settings#box-shadow)
 
 ### Function
 ```scss
@@ -181,7 +181,7 @@ $bk-browserContext: 16;
 
 ## Color
 ### Dependencies
-* [Color Settings](sass-settings#colors)
+* [Color Settings](scss-settings#colors)
 
 ### Function
 ```scss
@@ -239,7 +239,7 @@ $bk-browserContext: 16;
 
 ## Ease
 ### Dependencies
-* [Ease Settings](sass-settings#Easings)
+* [Ease Settings](scss-settings#Easings)
 
 ### Function
 ```scss
@@ -282,7 +282,7 @@ $bk-browserContext: 16;
 
 ## Font Family
 ### Dependencies
-* [Font Families Settings](sass-settings#font-families)
+* [Font Families Settings](scss-settings#font-families)
 
 ### Function
 ```scss
@@ -405,8 +405,8 @@ $bk-browserContext: 16;
 
 ## Space
 ### Dependencies
-* [Grid Settings](sass-settings#grid)
-* [Calc REM Function](sass-functions#calc-rem)
+* [Grid Settings](scss-settings#grid)
+* [Calc REM Function](scss-functions#calc-rem)
 
 ### Function
 ```scss

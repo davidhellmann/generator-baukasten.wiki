@@ -1,10 +1,10 @@
 ### Content Directory
 * [Home](home)
 
-### Craft CMS Stuff
+### Craft CMS
 * [Templates](craft-cms-templates)
 
-#### Sass
-* [Settings](sass-settings)
-* [Functions](sass-functions)
-* [Mixins](sass-mixins)
+#### Scss
+* [Settings](scss-settings)
+* [Functions](scss-functions)
+* [Mixins](scss-mixins)

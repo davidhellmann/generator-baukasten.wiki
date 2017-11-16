@@ -12,7 +12,7 @@
 
 ## Border Radius
 ### Dependencies
-* [Border Radius Function](sass-functions#border-radius)
+* [Border Radius Function](scss-functions#border-radius)
 
 ```scss
 /* -------------------------------------------------- */
@@ -40,7 +40,7 @@ $dh-borderradius: (
 
 ## Box Shadows
 ### Dependencies
-* [Box Shadow Function](sass-functions#box-shadow)
+* [Box Shadow Function](scss-functions#box-shadow)
 ```scss
 /* -------------------------------------------------- */
 /*    Box Shadow
@@ -112,7 +112,7 @@ $breakpoints: $bk-breakpoints;
 
 ## Colors
 ### Dependencies
-* [Colors Function](sass-functions#color)
+* [Colors Function](scss-functions#color)
 ```scss
 /*
  |--------------------------------------------------------------------------
@@ -190,7 +190,7 @@ $bk-colors: map-merge($bk-colored, $bk-grayShades);
 
 ## Easings
 ### Dependencies
-* [Ease Function](sass-functions#ease)
+* [Ease Function](scss-functions#ease)
 
 ```scss
 /*
@@ -257,7 +257,7 @@ $bk-easings: (
 
 ## Font Families
 ### Dependencies
-* [Font Family Function](sass-functions#font-family)
+* [Font Family Function](scss-functions#font-family)
 
 ```scss
 /*
@@ -308,7 +308,7 @@ $bk-fontfamilies: (
 ## Font Sizes
 ### Dependencies
 * [Modular Scale](https://github.com/modularscale/modularscale-sass)
-* [Breakpoint Settings](sass-settings#breakpoints)
+* [Breakpoint Settings](scss-settings#breakpoints)
 
 ```scss
 /*
@@ -346,10 +346,10 @@ $modularscale: (
 
 ## Grid
 ### Dependencies
-* [Grid Mixin](sass-mixins#grid)
-* [Offset Mixin](sass-mixins#offset)
-* [Push Mixin](sass-mixins#push)
-* [Pull Mixin](sass-mixins#pull)
+* [Grid Mixin](scss-mixins#grid)
+* [Offset Mixin](scss-mixins#offset)
+* [Push Mixin](scss-mixins#push)
+* [Pull Mixin](scss-mixins#pull)
 
 ```scss
 /*
